@@ -1,8 +1,8 @@
 # The World in One Day — Monday 7 December 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261207.svg)](https://make.fun/bounty/news-image-20261207)
-[![rank](https://make.fun/badge/news-image-20261207/rank.svg)](https://make.fun/bounty/news-image-20261207)
-[![reward](https://make.fun/badge/news-image-20261207/reward.svg)](https://make.fun/bounty/news-image-20261207)
+[![rank](https://make.fun/badge/news-image-20261207/gunawanp-ux/news-image-20261207/rank.svg)](https://make.fun/bounty/news-image-20261207)
+[![reward](https://make.fun/badge/news-image-20261207/gunawanp-ux/news-image-20261207/reward.svg)](https://make.fun/bounty/news-image-20261207)
 
 Entry for the [make.fun bounty "Sum up 7 December's world news in one image"](https://make.fun/bounty/news-image-20261207) (news-image-20261207, $100 pool, 50 paid places).
 
